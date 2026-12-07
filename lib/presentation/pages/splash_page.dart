@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:maternal_infant_care/presentation/pages/main_navigation_shell.dart';
 import 'package:maternal_infant_care/presentation/pages/onboarding_page.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:maternal_infant_care/domain/services/auth_service.dart';
 import 'package:maternal_infant_care/presentation/viewmodels/user_provider.dart';
 
 class SplashPage extends ConsumerStatefulWidget {
@@ -38,9 +38,9 @@ class _SplashPageState extends ConsumerState<SplashPage>
   void _navigateToNext() async {
     await Future.delayed(const Duration(seconds: 2));
     if (mounted) {
-      Session? session;
+      AppSession? session;
       try {
-        session = Supabase.instance.client.auth.currentSession;
+        session = AuthService.instance.currentSession;
       } catch (_) {
         session = null;
       }

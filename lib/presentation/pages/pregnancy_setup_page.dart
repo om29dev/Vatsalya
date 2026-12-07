@@ -98,7 +98,7 @@ class _PregnancySetupPageState extends ConsumerState<PregnancySetupPage> {
 
       await repo.savePregnancy(pregnancy);
 
-      // Save start_date to Supabase User Metadata
+      // Save start_date to backend user metadata
       print('DEBUG: Saving pregnancy setup - lastPeriodDate: ${lastPeriodDate.toIso8601String()}');
       final authService = ref.read(authServiceProvider);
       await authService.updateUserMetadata({

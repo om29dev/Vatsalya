@@ -8,7 +8,7 @@ import 'package:maternal_infant_care/core/utils/notification_service.dart';
 import 'package:maternal_infant_care/data/local/hive_adapters.dart';
 import 'package:maternal_infant_care/presentation/pages/splash_page.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:maternal_infant_care/domain/services/auth_service.dart';
 import 'package:maternal_infant_care/core/constants/env.dart';
 
 void main() async {
@@ -35,11 +35,8 @@ void main() async {
     // Load Environment Variables
     await dotenv.load(fileName: ".env");
 
-    // Initialize Supabase
-    await Supabase.initialize(
-      url: Env.supabaseUrl,
-      anonKey: Env.supabaseAnonKey,
-    );
+    // Initialize local Node.js auth session
+    await AuthService.instance.initialize();
 
     
     try {

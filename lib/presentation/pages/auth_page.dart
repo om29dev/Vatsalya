@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:maternal_infant_care/domain/services/auth_service.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 
@@ -7,7 +8,6 @@ import 'package:maternal_infant_care/presentation/viewmodels/auth_provider.dart'
 import 'package:maternal_infant_care/presentation/pages/main_navigation_shell.dart';
 import 'package:maternal_infant_care/presentation/pages/pregnancy_setup_page.dart';
 import 'package:maternal_infant_care/presentation/pages/register_page.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 class AuthPage extends ConsumerStatefulWidget {
   const AuthPage({super.key});

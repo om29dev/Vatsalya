@@ -21,20 +21,12 @@ class Env {
     _cachedGeminiKey = trimmed;
   }
 
-  static String get supabaseUrl {
+  static String get apiBaseUrl {
     try {
-      return dotenv.env['SUPABASE_URL'] ?? '';
-    } catch (_) {
-      return '';
-    }
-  }
-
-  static String get supabaseAnonKey {
-    try {
-      return dotenv.env['SUPABASE_ANON_KEY'] ?? '';
-    } catch (_) {
-      return '';
-    }
+      final envUrl = dotenv.env['API_BASE_URL'] ?? '';
+      if (envUrl.isNotEmpty) return envUrl;
+    } catch (_) {}
+    return 'http://10.0.2.2:3000';
   }
 
   static String get geminiApiKey {
