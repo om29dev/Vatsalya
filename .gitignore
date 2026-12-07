@@ -118,6 +118,11 @@ test/.test_coverage.dart
 *.temp
 *.bak
 *.backup
+*analysis*.txt
+analyze_output.txt
+test_output.txt
+final_check.txt
+*.keystore
 *~
 
 # OS specific

@@ -5,6 +5,7 @@ import 'package:maternal_infant_care/presentation/viewmodels/user_meta_provider.
 import 'package:maternal_infant_care/presentation/viewmodels/user_provider.dart';
 import 'package:maternal_infant_care/presentation/viewmodels/language_provider.dart';
 import 'package:maternal_infant_care/core/services/translation_service.dart';
+import 'package:maternal_infant_care/core/constants/env.dart';
 import 'package:maternal_infant_care/core/utils/notification_service.dart';
 import 'package:intl/intl.dart';
 import 'package:maternal_infant_care/presentation/widgets/translatable_text.dart';
@@ -340,6 +341,68 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
             },
             icon: const Icon(Icons.notification_important_outlined),
             label: const Text('Test Notification'),
+          ),
+          const SizedBox(height: 24),
+          _buildSectionHeader('AI Assistant'),
+          const SizedBox(height: 12),
+          ListTile(
+            leading: const Icon(Icons.key_outlined),
+            title: const Text('Gemini API Key'),
+            subtitle: Text(
+              Env.geminiApiKey.isEmpty ? 'Not configured (offline mode)' : 'Configured',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            tileColor: Theme.of(context).colorScheme.surfaceContainerHighest.withValues(alpha: 0.3),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+            onTap: _showGeminiKeyDialog,
+          ),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _showGeminiKeyDialog() async {
+    final controller = TextEditingController(text: Env.geminiApiKey);
+    await showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Gemini API Key'),
+        content: TextField(
+          controller: controller,
+          obscureText: true,
+          decoration: const InputDecoration(
+            labelText: 'API Key',
+            hintText: 'Enter your Gemini API key',
+            border: OutlineInputBorder(),
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () async {
+              await Env.setGeminiApiKey('');
+              if (context.mounted) {
+                Navigator.pop(context);
+                setState(() {});
+              }
+            },
+            child: const Text('Clear'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('Cancel'),
+          ),
+          ElevatedButton(
+            onPressed: () async {
+              await Env.setGeminiApiKey(controller.text);
+              if (context.mounted) {
+                Navigator.pop(context);
+                setState(() {});
+                ScaffoldMessenger.of(context).showSnackBar(
+                  const SnackBar(content: Text('Gemini API key saved')),
+                );
+              }
+            },
+            child: const Text('Save'),
           ),
         ],
       ),

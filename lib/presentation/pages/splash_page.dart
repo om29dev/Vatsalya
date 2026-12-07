@@ -38,7 +38,12 @@ class _SplashPageState extends ConsumerState<SplashPage>
   void _navigateToNext() async {
     await Future.delayed(const Duration(seconds: 2));
     if (mounted) {
-      final session = Supabase.instance.client.auth.currentSession;
+      Session? session;
+      try {
+        session = Supabase.instance.client.auth.currentSession;
+      } catch (_) {
+        session = null;
+      }
       
       if (session != null) {
         // Restore user profile type from metadata

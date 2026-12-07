@@ -1,0 +1,9 @@
+Copyright (c) 2026 Vatsalya Authors. All Rights Reserved.
+
+Title of Work: Vatsalya - Offline-First Maternal & Infant Care Application
+Category: Computer Software / Mobile Application (Flutter / Dart / Android)
+
+All source code, algorithms, local notification scheduling pipelines,
+offline-first data models, and user interface designs in this repository
+are original works created by the Vatsalya Authors, except for third-party
+open-source dependencies listed in pubspec.yaml and NOTICE.

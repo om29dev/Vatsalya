@@ -17,5 +17,8 @@ void main() {
     // Verify key elements on the SplashPage
     expect(find.text('Vatsalya'), findsOneWidget);
     expect(find.text('Nurturing Growth, Daily.'), findsOneWidget);
+
+    // Advance past any splash screen timers so no pending timers remain.
+    await tester.pump(const Duration(seconds: 3));
   });
 }

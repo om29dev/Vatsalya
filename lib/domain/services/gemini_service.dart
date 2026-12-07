@@ -14,12 +14,14 @@ class GeminiService {
   }
 
   Future<String> generateContent(String prompt) async {
+    if (Env.geminiApiKey.isEmpty) {
+      return 'Gemini API key is not configured. Please add your API key in Settings.';
+    }
     try {
       final content = [Content.text(prompt)];
       final response = await _model.generateContent(content);
       return response.text ?? 'No response from AI.';
     } catch (e) {
-      print('Gemini generateContent error: $e');
       return 'Sorry, I encountered an error. Please try again.';
     }
   }
@@ -30,7 +32,7 @@ class GeminiService {
 
   Future<String> sendMessage(String message) async {
     if (Env.geminiApiKey.isEmpty) {
-      return 'Error: Gemini API key is missing. Please check your .env file.';
+      return 'Gemini API key is not configured. Please add your API key in Settings.';
     }
 
     try {

@@ -1,0 +1,15 @@
+Vatsalya
+Copyright (c) 2026 Vatsalya Authors. All Rights Reserved.
+
+This product includes third-party open-source software packages managed via
+pubspec.yaml (Dart/Flutter ecosystem), including but not limited to:
+- flutter_riverpod (MIT License)
+- hive / hive_flutter (Apache-2.0 License)
+- flutter_local_notifications (BSD-3-Clause License)
+- fl_chart (MIT License)
+- sqflite (MIT License)
+- google_generative_ai (Apache-2.0 License)
+- translator_plus (MIT License)
+- pdf / printing (Apache-2.0 License)
+
+Each third-party package remains subject to its respective license terms.
