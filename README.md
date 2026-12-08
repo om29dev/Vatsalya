@@ -178,5 +178,14 @@ GEMINI_API_KEY=your-google-ai-studio-key
 
 ---
 
+## Team
+
+- Madhav Khobare
+- Om Bharambe
+- Atharva Lokhande
+- Sidhant Mattoo
+
+---
+
 **Developed with ❤️ by Vatsalya Team**  
 *Maternal & Infant health is a human right. Vatsalya aims to make it organized.*
