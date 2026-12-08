@@ -4,7 +4,7 @@ import 'package:http/http.dart' as http;
 class AiRepository {
   final String _apiKey;
   // Using the v1 endpoint for gemini-pro-1.0 as requested
-  static const String _baseUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent';
+  static const String _baseUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent';
 
   AiRepository({required String apiKey}) : _apiKey = apiKey;
 

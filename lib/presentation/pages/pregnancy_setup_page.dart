@@ -116,6 +116,7 @@ class _PregnancySetupPageState extends ConsumerState<PregnancySetupPage> {
         );
       }
     } catch (e) {
+      print('DEBUG: Error saving pregnancy setup: $e');
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text('Error: ${e.toString()}')),

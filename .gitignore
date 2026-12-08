@@ -122,6 +122,7 @@ test/.test_coverage.dart
 analyze_output.txt
 test_output.txt
 final_check.txt
+flutter_*.png
 *.keystore
 *~
 
@@ -154,7 +155,12 @@ analysis_report.txt
 .AppleDouble
 .LSOverride
 
-# Project specific
-# Add any project-specific files to ignore here
+# Node.js / Backend
 node_modules/
 backend/data/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+dist/

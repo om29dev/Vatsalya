@@ -1,16 +1,20 @@
 # Vatsalya: Maternal & Infant Care 🤱👶
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.0%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-3.0%2B-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
-[![Architecture](https://img.shields.io/badge/Architecture-MVVM-FF6B6B?style=for-the-badge)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
-[![Supabase](https://img.shields.io/badge/Backend-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
-[![Gemini](https://img.shields.io/badge/AI-Gemini%20Pro-4285F4?style=for-the-badge&logo=google-ai&logoColor=white)](https://ai.google.dev/)
+[![made-with-flutter](https://img.shields.io/badge/Made%20with-Flutter-1f425f.svg)](https://flutter.dev/)
+[![made-with-dart](https://img.shields.io/badge/Made%20with-Dart-1f425f.svg)](https://dart.dev/)
+[![made-with-nodejs](https://img.shields.io/badge/Made%20with-Node.js-1f425f.svg)](https://nodejs.org/)
+[![Google Gemini](https://img.shields.io/badge/Powered%20by-Google%20Gemini-8E75B2.svg)](https://aistudio.google.com/)
+[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/MadhavK3/Vatsalya/graphs/commit-activity)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+[![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
 
 **Vatsalya** is a premium, feature-rich mobile application designed to be a companion for parents through the beautiful journey of pregnancy and early childhood. Built with **Production-Grade Clean MVVM Architecture**, it combines health tracking, medical records, and AI-powered intelligence to provide a seamless care experience.
 
 ---
 
 ## 📑 Table of Contents
+- [📱 Screenshots](#-screenshots)
 - [✨ Key Modules](#-key-modules)
 - [🤖 Intelligence Layer](#-intelligence-layer)
 - [🏗️ Architectural Excellence](#️-architectural-excellence)
@@ -19,6 +23,18 @@
 - [📝 Configuration](#-configuration)
 - [📊 Project Roadmap](#-project-roadmap)
 - [🔒 Privacy & Security](#-privacy--security)
+
+---
+
+## 📱 Screenshots
+
+| Dashboard | Pregnancy Tracker | Vatsalya AI |
+| :---: | :---: | :---: |
+| ![Dashboard](docs/screenshots/dashboard.webp) | ![Pregnancy Tracker](docs/screenshots/pregnancy_tracker.webp) | ![Vatsalya AI](docs/screenshots/vatsalya_ai.webp) |
+
+| Smart Reminders | Vaccinations | Smart Nursery |
+| :---: | :---: | :---: |
+| ![Smart Reminders](docs/screenshots/reminders.webp) | ![Vaccinations](docs/screenshots/vaccinations.webp) | ![Smart Nursery](docs/screenshots/smart_nursery.webp) |
 
 ---
 
